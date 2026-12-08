@@ -1,4 +1,9 @@
-node_modules
-dist
+# Dependencies
+node_modules/
+
+# Environment variables
 .env
-*.log
+.env.*
+
+# Backend Git backup
+upahars-backend/.git-backup/
